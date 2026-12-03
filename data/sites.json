@@ -44,6 +44,19 @@
   ],
   "sites": [
     {
+      "index": 58,
+      "name": "OMNIAI公益站",
+      "url": "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_1751327121",
+      "domain": "t.me",
+      "tags": [
+        "公益",
+        "签到",
+        "注册赠送"
+      ],
+      "note": "注册送 1888 刀，每天签到 288 刀",
+      "added_date": "2026-12-03"
+    },
+    {
       "index": 57,
       "name": "吾爱破解-aiAPI",
       "url": "https://aiapi.52pojie.xyz/sign-up?aff=B0gu",

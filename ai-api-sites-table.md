@@ -10,6 +10,7 @@
 
 | 序号 | 站点 | 注册链接 | 标签 | 备注 | 添加日期 |
 | --- | --- | --- | --- | --- | --- |
+| 58 | OMNIAI公益站 | [注册链接](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_1751327121) | 公益; 签到; 注册赠送 | 注册送 1888 刀，每天签到 288 刀 | 2026-12-03 |
 | 57 | 吾爱破解-aiAPI | [注册链接](https://aiapi.52pojie.xyz/sign-up?aff=B0gu) | 注册赠送; DeepSeek | 注册直接得 70 美元额度，目前 DS4.1F 可用 | 2026-12-03 |
 | 56 | duzhouai.ccwu.cc | [注册链接](https://duzhouai.ccwu.cc/register?aff=TBHWFT28HN8C) | GPT | 注册5，GPT倍率0.1 | 2026-11-27 |
 | 55 | 星驰API公益站 | [注册链接](https://t.me/xingchi66bot?start=inv_1751327121) | 公益; 需加群; GPT | TG 进群领 1000 刀兑换码，GPT 0.5X 倍率。 | 2026-11-19 |
