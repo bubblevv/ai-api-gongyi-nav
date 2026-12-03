@@ -2,7 +2,7 @@
 
 > 收录 GPT、Claude、DeepSeek、Gemini、GLM、MiniMax、Codex、New API 等模型接口入口，适合编程、酒馆、龙虾和免费额度检索。
 
-更新日期：2026-11-27
+更新日期：2026-12-03
 
 这里整理可用于编程、酒馆、龙虾和日常模型调用的 AI API 公益站与中转站入口，重点覆盖 GPT、Claude、DeepSeek、Gemini、GLM、MiniMax、Codex 等常见模型。
 
@@ -10,6 +10,7 @@
 
 | 序号 | 站点 | 注册链接 | 标签 | 备注 | 添加日期 |
 | --- | --- | --- | --- | --- | --- |
+| 57 | 吾爱破解-aiAPI | [注册链接](https://aiapi.52pojie.xyz/sign-up?aff=B0gu) | 注册赠送; DeepSeek | 注册直接得 70 美元额度，目前 DS4.1F 可用 | 2026-12-03 |
 | 56 | duzhouai.ccwu.cc | [注册链接](https://duzhouai.ccwu.cc/register?aff=TBHWFT28HN8C) | GPT | 注册5，GPT倍率0.1 | 2026-11-27 |
 | 55 | 星驰API公益站 | [注册链接](https://t.me/xingchi66bot?start=inv_1751327121) | 公益; 需加群; GPT | TG 进群领 1000 刀兑换码，GPT 0.5X 倍率。 | 2026-11-19 |
 | 54 | axoai | [注册链接](https://axoai.cc/sign-up?aff=TzNK) | 注册赠送; 需加群; GPT; 低倍率 | 注册送 2 刀，加群 149635520 再送 3 刀，GPT 最低 0.05 倍率，相当于 100 刀。 | 2026-11-14 |

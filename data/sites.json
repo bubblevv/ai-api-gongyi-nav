@@ -1,7 +1,7 @@
 {
   "title": "AI API 公益站导航",
   "description": "收录 GPT、Claude、DeepSeek、Gemini、GLM、MiniMax、Codex、New API 等模型接口入口，适合编程、酒馆、龙虾和免费额度检索。",
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "keywords": [
     "ai api",
     "AI API",
@@ -43,6 +43,18 @@
     "酒馆 API"
   ],
   "sites": [
+    {
+      "index": 57,
+      "name": "吾爱破解-aiAPI",
+      "url": "https://aiapi.52pojie.xyz/sign-up?aff=B0gu",
+      "domain": "aiapi.52pojie.xyz",
+      "tags": [
+        "注册赠送",
+        "DeepSeek"
+      ],
+      "note": "注册直接得 70 美元额度，目前 DS4.1F 可用",
+      "added_date": "2026-12-03"
+    },
     {
       "index": 56,
       "name": "duzhouai.ccwu.cc",
