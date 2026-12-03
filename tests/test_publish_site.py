@@ -55,6 +55,18 @@ class ParseCopyTests(unittest.TestCase):
         self.assertEqual(site.url, "https://t.me/xingchi66bot?start=inv_1751327121")
         self.assertEqual(site.tags, ("公益", "需加群", "GPT"))
 
+    def test_parse_accepts_telegram_bot_ref_link(self) -> None:
+        copy_text = """站点：OMNIAI公益站
+链接：https://t.me/OmniAI_cc_Assistant_Bot?start=ref_1751327121
+标签：公益;签到;注册赠送
+备注：注册送 1888 刀，每天签到 288 刀
+"""
+
+        site = publish_site.parse_site_copy(copy_text, added_date="2026-12-03")
+
+        self.assertEqual(site.url, "https://t.me/OmniAI_cc_Assistant_Bot?start=ref_1751327121")
+        self.assertEqual(site.tags, ("公益", "签到", "注册赠送"))
+
     def test_parse_rejects_telegram_link_without_bot_invite(self) -> None:
         with self.assertRaisesRegex(ValueError, "referral"):
             publish_site.parse_site_copy("站点：星河\nhttps://t.me/xingchi66bot", added_date="2026-11-19")
@@ -63,6 +75,12 @@ class ParseCopyTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "referral"):
             publish_site.parse_site_copy(
                 "站点：星河\nhttps://example.com/bot?start=inv_1751327121", added_date="2026-11-19"
+            )
+
+    def test_parse_rejects_telegram_link_with_unknown_start_payload(self) -> None:
+        with self.assertRaisesRegex(ValueError, "referral"):
+            publish_site.parse_site_copy(
+                "站点：星河\nhttps://t.me/examplebot?start=promo_1751327121", added_date="2026-12-03"
             )
 
     def test_parse_rejects_missing_name(self) -> None:

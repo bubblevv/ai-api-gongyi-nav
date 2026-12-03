@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 
 REFERRAL_SIGNALS = ("aff=", "ref=", "invite=", "/invite/")
 TELEGRAM_INVITE_HOSTS = {"t.me", "telegram.me", "telegram.dog"}
-TELEGRAM_INVITE_PATTERN = re.compile(r"(?:^|[?&])start=inv_[A-Za-z0-9_]+", re.IGNORECASE)
+TELEGRAM_INVITE_PATTERN = re.compile(r"(?:^|[?&])start=(?:inv|ref)_[A-Za-z0-9_]+", re.IGNORECASE)
 
 
 def is_telegram_invite(url: str) -> bool:
