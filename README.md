@@ -64,3 +64,4 @@
 | 27 | code-relay | [注册链接](https://api.code-relay.com/register?aff=IT8g) | Claude; 注册赠送 | 登录送50刀，有Claude |  |
 | 28 | 小白code | [注册链接](https://token.dialoguedui.com/register?aff=Y7KGR7NHJJVP) | 签到; 生图; 活动取消 | 【0527】注册活动暂时已经取消 |  |
 | 29 | super | [注册链接](https://superapi.buzz/register?aff=E3S9) | 签到; Plus; 超低倍率; 限时活动 | 登录送4刀，但是倍率是0.001；限时随机开放，正常plus倍率0.1，约等于4000刀/40刀 |  |
+| 59 | SuperToken | [SuperToken](https://std.ai.id) | OpenAI; Anthropic; DeepSeek; MiniMax; USDT | 兼容 OpenAI 与 Anthropic 双协议的 50+ 模型 API 中转站（文档 std.ai.id/docs，公开定价 std.ai.id/pricing）；提供 st/deepseek-v4.1-flash-free、st/MiniMaxAI/MiniMax-M2.7:FREE 免费模型，支持 USDT TRC20 / IDR 预付按量计费（运营方自荐，无推广参数） | 2026-12-26 |
